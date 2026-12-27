@@ -6,6 +6,7 @@
  * Requires at least: 5.0
  * Requires PHP:      7.0
  * Author:            Monir
+ * Author URI:        https://www.linkedin.com/in/monirwpc/
  * License:           GPL-2.0-or-later
  * Text Domain:       mmisdl
  */
